@@ -274,8 +274,21 @@ Through this project, I gained practical exposure to:
 
 MCA Student | Aspiring Cloud & DevOps Engineer
 
-- GitHub: https://github.com/YOUR-GITHUB-USERNAME
-- LinkedIn: https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/
+- GitHub: PS C:\Users\dhana\Downloads\DevOps Learning & Projects\ALL DevOps Projects\terraform-aws-infrastructure> git pull --rebase origin main
+From https://github.com/Dhananjaykhaire/terraform-aws-infrastructure
+ * branch            main       -> FETCH_HEAD
+Successfully rebased and updated refs/heads/main.
+PS C:\Users\dhana\Downloads\DevOps Learning & Projects\ALL DevOps Projects\terraform-aws-infrastructure> git push origin main
+Enumerating objects: 11, done.
+Counting objects: 100% (11/11), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (10/10), done.
+Writing objects: 100% (10/10), 68.12 KiB | 13.62 MiB/s, done.
+Total 10 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), done.
+To https://github.com/Dhananjaykhaire/terraform-aws-infrastructure.git
+   34bb811..ac33e3c  main -> main
+- LinkedIn: https://www.linkedin.com/in/dhananjay-khaire-ab1414255/
 
 ---
 
